@@ -23,11 +23,7 @@ export default function CaseStudies() {
       </header>
 
       <main className="max-w-6xl mx-auto px-6 pt-20 pb-24 relative">
-        {/* Page Backlink & Intro */}
         <div className="mb-16">
-          <a href="/" className="text-xs font-mono text-amber-500 hover:underline tracking-widest uppercase block mb-6">
-            ← Back to Corporate Home
-          </a>
           <span className="text-xs uppercase tracking-widest text-neutral-500 font-bold block">TECHNICAL DEPLOYMENTS</span>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight text-neutral-900 mt-2">
             Engineering Case Studies
