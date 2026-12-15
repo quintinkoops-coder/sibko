@@ -29,11 +29,29 @@
   ],
   "env": {
     "production": {
+      "name": "sibko",
       "d1_databases": [
         {
           "binding": "DB",
           "database_name": "sibko-db",
           "database_id": "071c44c8-e18c-4d9a-b7b7-45c730a5ee85"
+        }
+      ],
+      "vars": {
+        "RESEND_FROM_EMAIL": "Drawing Automator <quintin@sibko.co.nz>"
+      },
+      "routes": [
+        {
+          "pattern": "sibko.co.nz",
+          "custom_domain": true,
+          "enabled": true,
+          "previews_enabled": false
+        },
+        {
+          "pattern": "www.sibko.co.nz",
+          "custom_domain": true,
+          "enabled": true,
+          "previews_enabled": false
         }
       ]
     }
