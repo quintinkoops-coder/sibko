@@ -4,17 +4,18 @@ export default async function CommissionPage() {
   return (
     <div className="min-h-screen bg-neutral-50 text-neutral-900 flex flex-col">
       {/* Header / Navigation */}
-      <header className="border-b border-neutral-200 bg-neutral-50/80 backdrop-blur sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-6 h-20 flex justify-between items-center">
-          <a href="/" className="transition-opacity hover:opacity-90">
-            <img 
-              src="/logo.svg" 
-              alt="Sibko Limited Logo" 
-              className="h-14 w-auto object-contain" 
+      <header className="sticky top-0 z-50 border-b border-neutral-800 bg-neutral-950 text-white backdrop-blur">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-4">
+          <a href="/" className="flex shrink-0 items-center gap-3 transition-opacity hover:opacity-90">
+            <img
+              src="/new-sibko-logo-2026.svg?v=20260927"
+              alt="Sibko Limited Logo"
+              className="h-7 w-auto object-contain"
             />
+            <span className="hidden text-xs font-medium uppercase tracking-[0.2em] text-slate-400 sm:inline">SIBKO Limited</span>
           </a>
-          <nav className="flex space-x-8 text-xs tracking-widest uppercase font-semibold text-neutral-600">
-            <a href="/" className="hover:text-amber-600 transition-colors">
+          <nav className="flex space-x-8 text-xs tracking-widest uppercase font-semibold text-neutral-300">
+            <a href="/" className="hover:text-amber-300 transition-colors">
               ← Return Home
             </a>
           </nav>

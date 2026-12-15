@@ -9,18 +9,15 @@ export default function CaseStudies() {
       <div className="absolute top-[600px] left-10 w-[300px] h-[300px] bg-blue-500/5 rounded-full blur-[120px] pointer-events-none" />
 
       {/* Navigation Header */}
-      <header className="border-b border-neutral-200/80 backdrop-blur-md bg-neutral-50/70 sticky top-0 z-50 px-6 py-4">
-        <div className="max-w-6xl mx-auto flex justify-between items-center">
-          <div className="flex items-center gap-3">
-            <img src="/logo.svg" alt="Sibko Limited Logo" className="h-7 w-auto" />
-            <span className="font-mono tracking-wider text-xs text-neutral-600 font-bold hidden sm:inline"></span>
-          </div>
-          <nav className="flex gap-6 md:gap-8 text-xs font-semibold tracking-widest text-neutral-600 items-center">
-            <a href="/" className="hover:text-amber-600 transition-colors">HOME</a>
-            <a href="/#divisions" className="hover:text-amber-600 transition-colors">DIVISIONS</a>
-            <a href="/#capabilities" className="hover:text-amber-600 transition-colors">CAPABILITIES</a>
-            <a href="/about" className="hover:text-amber-600 transition-colors">ABOUT US</a>
-            <a href="/commission" className="hover:text-amber-600 transition-colors bg-neutral-100 border border-neutral-300 px-4 py-2 rounded-lg -mt-2 hover:border-amber-600/30 text-neutral-700">CONTACT CORPORATE</a>
+      <header className="sticky top-0 z-50 border-b border-neutral-800 bg-neutral-950 px-6 py-4 text-white backdrop-blur-md">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-6">
+          <a href="/" className="flex shrink-0 items-center gap-3">
+            <img src="/new-sibko-logo-2026.svg?v=20260927" alt="Sibko Limited Logo" className="h-7 w-auto" />
+            <span className="hidden text-xs font-medium uppercase tracking-[0.2em] text-slate-400 sm:inline">SIBKO Limited</span>
+          </a>
+          <nav className="flex items-center gap-4 text-[10px] font-medium uppercase tracking-[0.14em] text-slate-400 sm:gap-7 sm:text-[11px] sm:tracking-[0.18em]">
+            <a href="/" className="hover:text-amber-300 transition-colors">HOME</a>
+            <a href="/about" className="hover:text-amber-300 transition-colors">ABOUT US</a>
           </nav>
         </div>
       </header>
@@ -46,39 +43,33 @@ export default function CaseStudies() {
           {/* Case Study 1 */}
           <div className="bg-neutral-200/40 border border-neutral-200 rounded-2xl p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center hover:border-neutral-300/60 transition-all duration-300">
             <div className="lg:col-span-5 aspect-[16/10] w-full overflow-hidden bg-neutral-50 relative rounded-xl border border-neutral-200">
-              <img 
-                src="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&fit=crop&w=600&q=80" 
-                alt="Scale Powertrain Assembly" 
-                className="w-full h-full object-cover opacity-70"
-              />
+              <div className="relative h-full">
+                <Image
+                  src="/Shade%20Systems%20custom%20canopy.jpg"
+                  alt="Custom architectural tensile canopy"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  className="object-contain opacity-70"
+                />
+              </div>
             </div>
             <div className="lg:col-span-7 flex flex-col justify-between h-full">
               <div>
                 <span className="text-[10px] font-mono tracking-wider text-amber-500 uppercase font-bold block mb-2">
-                  Sector: Premium Recreation
+                  Client: Shade Systems | Sector: Architectural Engineering
                 </span>
                 <h2 className="text-2xl font-bold text-neutral-900 tracking-tight mb-4">
-                  Project Aero-Youth: High-Tolerance Scaled Drivetrains
+                  Custom Architectural Tensile Canopy
                 </h2>
-                <p className="text-sm text-neutral-600 font-light leading-relaxed mb-6">
-                  Developing a zero-compromise mechanical powertrain override configuration for youth luxury vehicles. This deployment successfully modified commercial gearbox designs into low-voltage electronic safety drive arrays.
+                <p className="text-sm text-neutral-600 font-light leading-relaxed mb-4">
+                  Complete structural and mechanical design of a bespoke architectural shade canopy, incorporating a curved steel support structure and purpose-designed membrane tensioning hardware.
                 </p>
-                
-                {/* Micro Metrics Breakdown */}
-                <div className="grid grid-cols-3 gap-4 border-t border-neutral-200 pt-4 mb-4">
-                  <div>
-                    <span className="text-xs text-neutral-500 block font-mono">TOLERANCE</span>
-                    <span className="text-sm font-bold text-neutral-700">±0.02mm</span>
-                  </div>
-                  <div>
-                    <span className="text-xs text-neutral-500 block font-mono">LOAD CAP</span>
-                    <span className="text-sm font-bold text-neutral-700">120kg Max</span>
-                  </div>
-                  <div>
-                    <span className="text-xs text-neutral-500 block font-mono">EFFICIENCY</span>
-                    <span className="text-sm font-bold text-amber-500">+14% Gain</span>
-                  </div>
-                </div>
+                <p className="text-sm text-neutral-600 font-light leading-relaxed mb-6">
+                  The project demonstrates the integration of complex geometry, structural design and custom mechanical components to create a distinctive, functional architectural installation.
+                </p>
+                <p className="text-xs font-mono text-neutral-500 leading-relaxed">
+                  <span className="font-bold text-neutral-700">Key Capabilities:</span> Structural Design · Mechanical Engineering · Tensile Membrane Systems · Custom Hardware Development
+                </p>
               </div>
             </div>
           </div>
@@ -86,39 +77,47 @@ export default function CaseStudies() {
           {/* Case Study 2 */}
           <div className="bg-neutral-200/40 border border-neutral-200 rounded-2xl p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center hover:border-neutral-300/60 transition-all duration-300">
             <div className="lg:col-span-5 aspect-[16/10] w-full overflow-hidden bg-neutral-50 relative rounded-xl border border-neutral-200">
-              <img 
-                src="https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=600&q=80" 
-                alt="Thermal hardware lab test" 
-                className="w-full h-full object-cover opacity-70"
-              />
+              <div className="grid h-full grid-cols-2 grid-rows-2">
+                <div className="relative">
+                  <Image
+                    src="/Shade%20Systems%2090kN%20complaince%20test.jpg"
+                    alt="Shade Systems 90 kN compliance test"
+                    fill
+                    sizes="(max-width: 1024px) 50vw, 20vw"
+                    className="object-contain opacity-70"
+                  />
+                </div>
+                <div className="relative">
+                  <Image
+                    src="/Shade%20Systems%20Canopy%20hardware.jpg"
+                    alt="Shade Systems canopy hardware"
+                    fill
+                    sizes="(max-width: 1024px) 50vw, 20vw"
+                    className="object-contain opacity-70"
+                  />
+                </div>
+                <div className="relative col-span-2">
+                  <Image
+                    src="/Shade%20Systems%20Tensioning%20hardware%20FEA.jpg"
+                    alt="Shade Systems tensioning hardware FEA"
+                    fill
+                    sizes="(max-width: 1024px) 50vw, 20vw"
+                    className="object-contain opacity-70"
+                  />
+                </div>
+              </div>
             </div>
             <div className="lg:col-span-7 flex flex-col justify-between h-full">
               <div>
                 <span className="text-[10px] font-mono tracking-wider text-amber-500 uppercase font-bold block mb-2">
-                  Sector: Advanced Hydration Systems
+                  Sector: Tension Membrane Systems
                 </span>
                 <h2 className="text-2xl font-bold text-neutral-900 tracking-tight mb-4">
-                  Therma-Shield: Multi-Barrier Vacuum Metallurgy
+                  90 kN Modular Tensioning Hardware
                 </h2>
                 <p className="text-sm text-neutral-600 font-light leading-relaxed mb-6">
-                  Applying industrial vacuum extraction parameters to premium lifestyle thermal hardware. By reducing thermal transfer pathways inside ultra-thin grade metal hulls, liquid cooling cycles were extended significantly.
+                  Designing and certifying modular 90kN tension membrane hardware, reducing welding time, parts reduction and higher load capacity for international application.
                 </p>
-                
-                {/* Micro Metrics Breakdown */}
-                <div className="grid grid-cols-3 gap-4 border-t border-neutral-200 pt-4 mb-4">
-                  <div>
-                    <span className="text-xs text-neutral-500 block font-mono">MATERIAL</span>
-                    <span className="text-sm font-bold text-neutral-700">Grade 316 SS</span>
-                  </div>
-                  <div>
-                    <span className="text-xs text-neutral-500 block font-mono">RETENTION</span>
-                    <span className="text-sm font-bold text-neutral-700">36 Hours Cold</span>
-                  </div>
-                  <div>
-                    <span className="text-xs text-neutral-500 block font-mono">VACUUM DEPTH</span>
-                    <span className="text-sm font-bold text-amber-500">10⁻⁶ Torr</span>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -126,39 +125,77 @@ export default function CaseStudies() {
           {/* Case Study 3 */}
           <div className="bg-neutral-200/40 border border-neutral-200 rounded-2xl p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center hover:border-neutral-300/60 transition-all duration-300">
             <div className="lg:col-span-5 aspect-[16/10] w-full overflow-hidden bg-neutral-50 relative rounded-xl border border-neutral-200">
-              <img 
-                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80" 
-                alt="Medical engineering layout" 
-                className="w-full h-full object-cover opacity-70"
-              />
+              <div className="grid h-full grid-cols-2 grid-rows-2">
+                <div className="relative col-span-2">
+                  <Image
+                    src="/SCA%20Polymeerruimte%20Rendering%201.jpg"
+                    alt="SCA polymeerruimte rendering"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 42vw"
+                    className="object-contain opacity-70"
+                  />
+                </div>
+                <div className="relative">
+                  <Image
+                    src="/SCA%20Polymeerruimte%20built%202.JPG"
+                    alt="SCA polymeerruimte built"
+                    fill
+                    sizes="(max-width: 1024px) 50vw, 20vw"
+                    className="object-contain opacity-70"
+                  />
+                </div>
+                <div className="relative">
+                  <Image
+                    src="/SCA%20Polymeerruimte%20built%203.JPG"
+                    alt="SCA polymeerruimte completed"
+                    fill
+                    sizes="(max-width: 1024px) 50vw, 20vw"
+                    className="object-contain opacity-70"
+                  />
+                </div>
+              </div>
             </div>
             <div className="lg:col-span-7 flex flex-col justify-between h-full">
               <div>
                 <span className="text-[10px] font-mono tracking-wider text-amber-500 uppercase font-bold block mb-2">
-                  Sector: Aged Care & Assisted Living
+                  Sector: Industrial Manufacturing
                 </span>
                 <h2 className="text-2xl font-bold text-neutral-900 tracking-tight mb-4">
-                  Ergo-Lift: High-Load Structural Articulation Overrides
+                  Polymer Processing Facility Design
                 </h2>
                 <p className="text-sm text-neutral-600 font-light leading-relaxed mb-6">
-                  Modifying custom hydraulic and pneumatic gear systems into low-profile mechanical assist platforms for premium senior living developments. Engineered to maximize functional support with minimal spatial interference.
+                  Designing new papermaking polymer area for capacity expansion. Providing maintenance access and necessary washdown requirements.
                 </p>
-                
-                {/* Micro Metrics Breakdown */}
-                <div className="grid grid-cols-3 gap-4 border-t border-neutral-200 pt-4 mb-4">
-                  <div>
-                    <span className="text-xs text-neutral-500 block font-mono">RIGIDITY RATIO</span>
-                    <span className="text-sm font-bold text-neutral-700">Zero Flex (Cast)</span>
-                  </div>
-                  <div>
-                    <span className="text-xs text-neutral-500 block font-mono">LOAD RATING</span>
-                    <span className="text-sm font-bold text-neutral-700">240kg Dynamic</span>
-                  </div>
-                  <div>
-                    <span className="text-xs text-neutral-500 block font-mono">INTEGRATION</span>
-                    <span className="text-sm font-bold text-amber-500">Flush Mount</span>
-                  </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Case Study 4 */}
+          <div className="bg-neutral-200/40 border border-neutral-200 rounded-2xl p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center hover:border-neutral-300/60 transition-all duration-300">
+            <div className="lg:col-span-5 aspect-[16/10] w-full overflow-hidden bg-neutral-50 relative rounded-xl border border-neutral-200">
+              <div className="relative h-full">
+                <div className="absolute inset-0">
+                  <Image
+                    src="/SCA%20BR11%20ombouw.JPG"
+                    alt="SCA BR11 project"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 42vw"
+                    className="object-contain opacity-70"
+                  />
                 </div>
+              </div>
+            </div>
+            <div className="lg:col-span-7 flex flex-col justify-between h-full">
+              <div>
+                <span className="text-[10px] font-mono tracking-wider text-amber-500 uppercase font-bold block mb-2">
+                  Sector: Industrial Equipment
+                </span>
+                <h2 className="text-2xl font-bold text-neutral-900 tracking-tight mb-4">
+                  Industrial Converting Line Reconfiguration
+                </h2>
+                <p className="text-sm text-neutral-600 font-light leading-relaxed mb-6">
+                  Rebuild of converting line including re-positioning of main pressurized lines, conveyor belts, access platforms. Working together with international equipment installation crew to rebuild a large section of the machinery park.
+                </p>
               </div>
             </div>
           </div>
